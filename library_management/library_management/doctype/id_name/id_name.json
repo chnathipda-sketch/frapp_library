@@ -1,0 +1,103 @@
+{
+ "actions": [],
+ "autoname": "naming_series:",
+ "creation": "2025-08-06 00:25:12.024871",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "customer_name",
+  "house_number",
+  "village_number",
+  "naming_series",
+  "column_break_wyzs",
+  "tel_number",
+  "sub_district",
+  "district",
+  "province"
+ ],
+ "fields": [
+  {
+   "fieldname": "customer_name",
+   "fieldtype": "Data",
+   "label": "Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "tel_number",
+   "fieldtype": "Data",
+   "label": "Tel.",
+   "reqd": 1
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "ID",
+   "options": "DR-.YY.-.####"
+  },
+  {
+   "fieldname": "column_break_wyzs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "house_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "house number",
+   "reqd": 1
+  },
+  {
+   "fieldname": "village_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Village Number",
+   "reqd": 1
+  },
+  {
+   "fieldname": "sub_district",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Sub district",
+   "reqd": 1
+  },
+  {
+   "fieldname": "district",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "District",
+   "reqd": 1
+  },
+  {
+   "fieldname": "province",
+   "fieldtype": "Data",
+   "label": "Province",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-08-06 04:24:08.261681",
+ "modified_by": "Administrator",
+ "module": "Library Management",
+ "name": "ID_name",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
